@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bosdock-daten": {
+      "type": "http",
+      "url": "${user_config.instance_url}/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.access_token}" }
+    }
+  }
+}

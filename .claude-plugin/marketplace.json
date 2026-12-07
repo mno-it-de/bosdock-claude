@@ -1,0 +1,17 @@
+{
+  "name": "bosdock",
+  "description": "Claude-Plugins für BOSdock: Daten-MCP und Admin-MCP einer BOSdock-Instanz mit Skills",
+  "owner": { "name": "MNO" },
+  "plugins": [
+    {
+      "name": "bosdock-daten",
+      "source": "./plugins/bosdock-daten",
+      "description": "Daten-MCP einer BOSdock-Instanz (Karten, Prozesse, Reports lesen, optional schreiben) mit Skill"
+    },
+    {
+      "name": "bosdock-admin",
+      "source": "./plugins/bosdock-admin",
+      "description": "Admin-MCP einer BOSdock-Instanz (Struktur lesen und mit Plan und Bestätigung ändern) mit Skill"
+    }
+  ]
+}

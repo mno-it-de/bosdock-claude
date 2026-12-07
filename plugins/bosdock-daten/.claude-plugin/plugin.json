@@ -1,0 +1,22 @@
+{
+  "name": "bosdock-daten",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Daten-MCP einer BOSdock-Instanz mit Skill",
+  "author": { "name": "MNO" },
+  "userConfig": {
+    "instance_url": {
+      "type": "string",
+      "title": "BOSdock-Adresse",
+      "description": "Adresse der Instanz ohne Pfad und ohne Schrägstrich am Ende, z. B. https://bosdock.example.org",
+      "required": true
+    },
+    "access_token": {
+      "type": "string",
+      "title": "Zugriffstoken",
+      "description": "Zugriffstoken bdk_… aus BOSdock (für den Admin-MCP: Konto mit Admin-Recht)",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
